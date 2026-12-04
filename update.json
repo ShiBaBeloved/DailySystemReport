@@ -1,6 +1,6 @@
 {
-    "installer_url":  "https://github.com/ShiBaBeloved/DailySystemReport/releases/download/v1.5.1/DailySystemReport_Setup_v1.5.1.exe",
-    "title":  "Hệ Thống Báo Cáo Partron v1.5.1",
-    "version":  "1.5.1",
-    "changelog":  "• Phiên bản V1.5.1  \n• Thêm chức năng kéo ảnh thay đổi vị trí ảnh."
+    "installer_url":  "https://github.com/ShiBaBeloved/DailySystemReport/releases/download/v1.5.2/DailySystemReport_Setup_v1.5.2.exe",
+    "title":  "Hệ Thống Báo Cáo Partron v1.5.2",
+    "version":  "1.5.2",
+    "changelog":  "• Phiên bản V1.5.2  \n• Thêm chức năng nhiệt độ, độ ẩm."
 }
